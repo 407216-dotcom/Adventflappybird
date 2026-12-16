@@ -27,12 +27,6 @@ https://sillycar1.itch.io/flappy-bird-but-santa
 - Godot Engine
 - GDScript
 
-## Source Code
-
-You can find the source code here:
-
-https://github.com/407216-dotcom/Adventflappybird
-
 ## About the Project
 
 This project was a fun (but tiring too) opportunity to learn about Godot.
